@@ -32,6 +32,12 @@ This isn't a complete AI dictionary — just plain-language definitions for the 
 
 **Large language model (LLM)** — A deep learning model trained on huge amounts of text, built to predict and generate language. ChatGPT, Claude, and similar tools are LLMs. They're the reason "AI" has come to mean "a thing you can chat with" for a lot of people, even though language models are just one branch of the broader field.
 
+<a id="tokens"></a>**Tokens** — The small chunks of text a language model reads and writes, usually a word or a piece of a word. Everything a model takes in, from your question to its instructions to the files you attach, is broken into tokens first, and the limits on how much a model can handle at once are counted in tokens.
+
+<a id="weights"></a>**Weights (model weights)** — The billions of numbers inside a trained model that encode what it learned during training. Once training ends they stay fixed: the same weights answer every user's conversation, and changing them means, in effect, a different model.
+
+<a id="context-window"></a>**Context window** — Everything a language model can "see" at once while it responds: its instructions, the conversation so far, any files or saved memories pulled in, and its own earlier replies. It has a size limit, measured in tokens, and anything outside it doesn't exist as far as that response is concerned.
+
 <a id="hallucination"></a>**Hallucination** — When a language model produces something that sounds confident and plausible but is false or made up: a citation that doesn't exist, a fact that was never true. It isn't lying, since the model has no intent; it's generating likely-sounding text, and likely-sounding isn't the same as correct.
 
 **Forecasting** — A machine learning application focused on predicting future values from past data — demand forecasting, weather prediction, that kind of thing. Less flashy than language or image generation, but one of the oldest and most widely used applications of ML.
